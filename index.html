@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CricBot — Cricket Fan Engagement</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- Floating Chat Widget -->
+    <div id="chat-widget">
+
+        <!-- Header -->
+        <div id="chat-header">
+            <span id="chat-title">🏏 CricBot</span>
+            <button id="chat-toggle" aria-label="Toggle chat">−</button>
+        </div>
+
+        <!-- Messages -->
+        <div id="chat-messages" role="log" aria-live="polite">
+            <div class="message bot">
+                <div class="bubble">
+                    👋 Hey! I'm CricBot. Ask me anything about cricket — stats, rules, history, or trivia.
+                </div>
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <div id="chat-input-area">
+            <button id="voice-btn" aria-label="Voice input" title="Voice input">🎤</button>
+            <input
+                id="chat-input"
+                type="text"
+                placeholder="Ask about cricket..."
+                autocomplete="off"
+            />
+            <button id="send-btn">Send</button>
+        </div>
+
+    </div>
+
+    <!-- Voice indicator -->
+    <div id="voice-indicator" class="hidden">🎙️ Listening...</div>
+
+    <script src="app.js"></script>
+</body>
+</html>
